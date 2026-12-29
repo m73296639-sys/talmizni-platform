@@ -8,6 +8,8 @@ import {
   saveCacheItem,
 } from './offlineDb';
 
+import { handleStaticFallback } from './staticEngine';
+
 const TOKEN_KEY = 'talmizni_token';
 
 export function getToken(): string | null {
@@ -39,7 +41,12 @@ export async function apiFetch<T = any>(
   }
 
   try {
-    const res = await fetch(`/api${path}`, { ...options, headers });
+    const apiBase = `${import.meta.env.BASE_URL}api`.replace(/\/+/g, '/');
+    const res = await fetch(`${apiBase}${path}`, { ...options, headers });
+    const ct = res.headers.get('content-type') || '';
+    if (res.status === 404 || !ct.includes('application/json')) {
+      return (await handleStaticFallback(path, options)) as T;
+    }
     const data = await res.json().catch(() => ({}));
     if (!res.ok) {
       throw new Error(data.error || 'حدث خطأ في الاتصال بالخادم');
