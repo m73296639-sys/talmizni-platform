@@ -1,0 +1,19 @@
+{
+  "name": "تلمذني | TALMIZNI",
+  "short_name": "تلمذني",
+  "description": "منصة التلمذة المسيحية المتكاملة — تطوير بشارة فريد",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B192C",
+  "theme_color": "#0B192C",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

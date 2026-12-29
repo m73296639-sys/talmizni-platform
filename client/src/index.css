@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #F8FAFC;
+    --bg-card: #FFFFFF;
+    --text-primary: #0B192C;
+    --text-secondary: #475569;
+    --border-color: #E2E8F0;
+    --navy: #0B192C;
+    --navy-light: #13294B;
+    --gold: #D4AF37;
+    --gold-soft: #F5E6B3;
+  }
+
+  html.dark {
+    --bg-primary: #07111E;
+    --bg-card: #0F1E36;
+    --text-primary: #F8FAFC;
+    --text-secondary: #CBD5E1;
+    --border-color: #1E3A5F;
+  }
+
+  body {
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+}
+
+.font-bible {
+  font-family: 'Amiri', 'Cairo', serif;
+  line-height: 2.1;
+}
+
+.card-surface {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="28" fill="#0B192C"/>
+  <!-- Light rays -->
+  <path d="M60 12V24M33 21L40 30M87 21L80 30M20 44L31 48M100 44L89 48" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+  <!-- Open Bible -->
+  <path d="M22 54C22 50 25 48 29 48H56C58.5 48 60 50 60 52.5V92C60 89.5 57.5 88 55 88H29C25 88 22 85.5 22 82V54Z" fill="#13294B" stroke="#D4AF37" stroke-width="3"/>
+  <path d="M98 54C98 50 95 48 91 48H64C61.5 48 60 50 60 52.5V92C60 89.5 62.5 88 65 88H91C95 88 98 85.5 98 82V54Z" fill="#13294B" stroke="#D4AF37" stroke-width="3"/>
+  <!-- Cross -->
+  <path d="M60 26V72M43 44H77" stroke="#F5D77F" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="60" cy="44" r="22" fill="#D4AF37" opacity="0.12"/>
+</svg>
